@@ -1,0 +1,38 @@
+[package]
+name = "rustcord"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+client-core.workspace = true
+model.workspace = true
+platform.workspace = true
+discord-voice.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+futures-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+zeroize.workspace = true
+wry.workspace = true
+winit.workspace = true
+getrandom.workspace = true
+egui = { git = "https://github.com/emilk/egui", rev = "4821fc54ae083ac516e137a61e70550330e55169", default-features = false, features = ["default_fonts"] }
+egui-winit = { git = "https://github.com/emilk/egui", rev = "4821fc54ae083ac516e137a61e70550330e55169", default-features = false, features = ["clipboard", "links"] }
+egui_system_fonts = { git = "https://github.com/emilk/egui", rev = "4821fc54ae083ac516e137a61e70550330e55169", default-features = false }
+softbuffer = { version = "0.4", default-features = false }
+opus2 = { version = "=0.4.0", default-features = false, features = ["backend-libopus", "static", "bundled"] }
+cpal = { version = "=0.18.2", default-features = false }
+base64 = "0.22"
+dirs.workspace = true
+egui_extras = { git = "https://github.com/emilk/egui", rev = "4821fc54ae083ac516e137a61e70550330e55169", default-features = false, features = ["http", "image", "gif"] }
+image = { version = "=0.25.10", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
+reqwest = { version = "=0.13.5", default-features = false, features = ["rustls", "http2", "json", "gzip", "deflate", "brotli", "multipart"] }
+flate2 = "1"
+rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs"] }
+time = { version = "0.3", features = ["local-offset"] }
+rfd = { version = "=0.17.2", default-features = false }
+
+[build-dependencies]
+embed-resource = "3.0.12"
