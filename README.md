@@ -1,5 +1,7 @@
 # Rustcord
 
+NOTE: NOT MAINTAINED, JUST A TEST TO LEARN DISCORD FUNCTIONALITY
+
 A small, fast native Discord client for Windows, written in Rust.
 
 > Unofficial. Using a third-party client is against Discord's Terms of Service. Use at your own risk.
